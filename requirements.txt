@@ -1,0 +1,2 @@
+# Python side (transcription). Remotion side: see README (Node + @remotion/cli).
+whisperx>=3.1
