@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.mp4
+subtitles/
+out/
+node_modules/
+.DS_Store
+.env
